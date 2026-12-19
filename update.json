@@ -1,0 +1,11 @@
+{
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apk": "PS1-Spieler-1.9-10.apk",
+  "sha256": "6d3227d7b139c2a2acb0f7836304d1e02e9f85dc0f586a6d51ac88343b1cdf6c",
+  "groesse": 2679431,
+  "neu": [
+    "Automatische Updates: die App aktualisiert sich ab jetzt selbst",
+    "Xbox- und andere Controller werden beim Verbinden erkannt, Menü per Controller bedienbar"
+  ]
+}
