@@ -1,16 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apk": "PS1-Spieler-2.0-11.apk",
-  "sha256": "f7695ecef15c51ca0faf8bc6d1661793bd5d4e5464869ba75f8186f0d0655a70",
-  "groesse": 2683527,
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apk": "PS1-Spieler-2.1-12.apk",
+  "sha256": "6bfdf8e6f48bf5fbda6605999cfe26a1d58a7e55afcda577e9c854408ce0544a",
+  "groesse": 2687623,
   "neu": [
-    "Neues Menü mit drei Reitern: Spiele, Optionen, Hilfe",
-    "Schnell-Speichern und Laden mit einem Tipp im Spiel",
-    "Vorspulen (2×, 3× oder 4×)",
-    "Einstellungen: Bilder überspringen, schnelle Grafik, Tastenvibration",
-    "Touch-Knöpfe: Größe und Sichtbarkeit einstellbar",
-    "Eigene Bilder für deine Spiele",
+    "Controller-Menü „Steuerung“: Xbox- und PlayStation-Controller werden erkannt, Tasten frei änderbar (gilt für alle Spiele)",
     "Neuer Startklang"
   ]
 }
