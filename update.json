@@ -1,12 +1,12 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "apk": "PS1-Spieler-2.2-13.apk",
-  "sha256": "541c16d7eb96e772467efbf3283c097222617840064221e03de4836a8585861e",
-  "groesse": 2687623,
+  "versionCode": 14,
+  "versionName": "2.3",
+  "apk": "PS1-Spieler-2.3-14.apk",
+  "sha256": "a20f45b637f968106ae6f47740edb633c0b3d350b5e9b57737eb8648cc467d2b",
+  "groesse": 2700245,
   "neu": [
-    "Update-Prüfung repariert (behebt „Falscher Signierschlüssel“)",
-    "Controller-Menü „Steuerung“: Xbox- und PlayStation-Controller werden erkannt, Tasten frei änderbar",
-    "Neuer, lauterer Startklang"
+    "Spiele-Bibliothek: Genre, Jahr und Beschreibung (aus Wikipedia, selbst änderbar)",
+    "Sortieren nach A–Z, Genre oder „Zuletzt gespielt“, Suche und Genre-Filter",
+    "Spiel-Daten werden sicherer gespeichert"
   ]
 }
