@@ -1,12 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "apk": "PS1-Spieler-2.7-18.apk",
-  "sha256": "2b2dbc42111746d70083266aee32fc0d2fa59c05dc90b1aa71132ac6fe3509f7",
+  "versionCode": 19,
+  "versionName": "2.8",
+  "apk": "PS1-Spieler-2.8-19.apk",
+  "sha256": "3eeadd88f5fad4e5d118fbd5c95e261fd367c544ab9a82eb92b8ea5acd1cbaf5",
   "groesse": 2724565,
   "neu": [
-    "Fernseher: läuft auf Android TV, Google TV und Fire TV Stick (TV-Kachel, Fernbedienung)",
-    "Xbox-, PS4- und PS5-Controller auch am Fire TV",
-    "Neues Spiel-Menü (Zurück-Taste, SELECT+START): speichern, laden, CD wechseln, beenden"
+    "Neu: Spielen im Auto mit Android Auto (nur im Stand, ab Android 15)",
+    "Beim Losfahren hält das Spiel automatisch an"
   ]
 }
