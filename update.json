@@ -1,11 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "apk": "PS1-Spieler-2.5-16.apk",
-  "sha256": "23f30908e0f35c4296cda335277717e799781744acd6fb0604bb0dafe34c8a7b",
+  "versionCode": 17,
+  "versionName": "2.6",
+  "apk": "PS1-Spieler-2.6-17.apk",
+  "sha256": "52b7f8e8703cda3d80c4b9a6fd67c105c3cd2d123f39b8b6358f0bf7b79faef6",
   "groesse": 2699911,
   "neu": [
-    "Spielstand von früher übernehmen: Spielstände eines Spiels mit anderem Namen wiederfinden",
-    "Beim Hinzufügen fragt die App, ob passende alte Spielstände übernommen werden sollen"
+    "Kopierschutz-Daten: .sbi-Dateien und CloneCD-Kopien (.ccd/.img/.sub) werden erkannt (z. B. für Frontschweine)",
+    "Spiel-Optionen zeigen „mit Kopierschutz-Daten“; neuer Hilfe-Eintrag"
   ]
 }
