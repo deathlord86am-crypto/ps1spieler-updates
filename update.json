@@ -1,12 +1,11 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "apk": "PS1-Spieler-2.4-15.apk",
-  "sha256": "b5a7d5eb732e75bed84a61b0a662d901804c5fcdf1ccbaf0077b2e70b17db725",
+  "versionCode": 16,
+  "versionName": "2.5",
+  "apk": "PS1-Spieler-2.5-16.apk",
+  "sha256": "23f30908e0f35c4296cda335277717e799781744acd6fb0604bb0dafe34c8a7b",
   "groesse": 2699911,
   "neu": [
-    "Frontschweine & Co.: .cue-Dateien finden ihre Track-Dateien auch bei anderen Dateinamen",
-    "Kompatibilitätsmodus je Spiel (wenn ein Spiel beim Laden hängt)",
-    "CD-Knopf: kurz tippen = nächste CD, lange drücken = Liste; letzte CD wird gemerkt"
+    "Spielstand von früher übernehmen: Spielstände eines Spiels mit anderem Namen wiederfinden",
+    "Beim Hinzufügen fragt die App, ob passende alte Spielstände übernommen werden sollen"
   ]
 }
