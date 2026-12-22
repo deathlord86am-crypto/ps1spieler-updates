@@ -1,11 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "apk": "PS1-Spieler-2.8-19.apk",
-  "sha256": "3eeadd88f5fad4e5d118fbd5c95e261fd367c544ab9a82eb92b8ea5acd1cbaf5",
-  "groesse": 2724565,
+  "versionCode": 20,
+  "versionName": "2.9",
+  "apk": "PS1-Spieler-2.9-20.apk",
+  "sha256": "efe57f2c12e56badc73fc4d8d0ab5de6dc11b7137610709b521203cb33f46811",
+  "groesse": 2728661,
   "neu": [
-    "Neu: Spielen im Auto mit Android Auto (nur im Stand, ab Android 15)",
-    "Beim Losfahren hält das Spiel automatisch an"
+    "Neu: Schritt-für-Schritt-Anleitungen in der Hilfe (Fernseher, Fire TV, Spiele übertragen, Controller, Android Auto)",
+    "Am Fernseher bleibt die Auswahl immer gut sichtbar"
   ]
 }
