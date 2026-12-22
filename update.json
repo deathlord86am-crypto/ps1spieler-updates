@@ -1,12 +1,12 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apk": "PS1-Spieler-2.3-14.apk",
-  "sha256": "a20f45b637f968106ae6f47740edb633c0b3d350b5e9b57737eb8648cc467d2b",
-  "groesse": 2700245,
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apk": "PS1-Spieler-2.4-15.apk",
+  "sha256": "b5a7d5eb732e75bed84a61b0a662d901804c5fcdf1ccbaf0077b2e70b17db725",
+  "groesse": 2699911,
   "neu": [
-    "Spiele-Bibliothek: Genre, Jahr und Beschreibung (aus Wikipedia, selbst änderbar)",
-    "Sortieren nach A–Z, Genre oder „Zuletzt gespielt“, Suche und Genre-Filter",
-    "Spiel-Daten werden sicherer gespeichert"
+    "Frontschweine & Co.: .cue-Dateien finden ihre Track-Dateien auch bei anderen Dateinamen",
+    "Kompatibilitätsmodus je Spiel (wenn ein Spiel beim Laden hängt)",
+    "CD-Knopf: kurz tippen = nächste CD, lange drücken = Liste; letzte CD wird gemerkt"
   ]
 }
