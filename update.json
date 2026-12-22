@@ -1,11 +1,11 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "apk": "PS1-Spieler-2.9-20.apk",
-  "sha256": "efe57f2c12e56badc73fc4d8d0ab5de6dc11b7137610709b521203cb33f46811",
-  "groesse": 2728661,
+  "versionCode": 21,
+  "versionName": "2.10",
+  "apk": "PS1-Spieler-2.10-21.apk",
+  "sha256": "d1d5700be1e2f3d57ee14de2ee6dee50c58a71a92f15352ed55a5459f0af6c13",
+  "groesse": 5649513,
   "neu": [
-    "Neu: Schritt-für-Schritt-Anleitungen in der Hilfe (Fernseher, Fire TV, Spiele übertragen, Controller, Android Auto)",
-    "Am Fernseher bleibt die Auswahl immer gut sichtbar"
+    "Neu: Schneller Modus zum Ausprobieren (Optionen) – Emulator läuft direkt auf dem Gerät, mit Rütteln",
+    "Normaler Modus bleibt Standard"
   ]
 }
