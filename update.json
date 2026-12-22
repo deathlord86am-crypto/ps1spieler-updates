@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "2.10",
-  "apk": "PS1-Spieler-2.10-21.apk",
-  "sha256": "d1d5700be1e2f3d57ee14de2ee6dee50c58a71a92f15352ed55a5459f0af6c13",
+  "versionCode": 22,
+  "versionName": "2.11",
+  "apk": "PS1-Spieler-2.11-22.apk",
+  "sha256": "26cf8bd1357e0a3acd9ff9ed43828fa6a0d59afdf4fc77ee621f170264514c98",
   "groesse": 5649513,
   "neu": [
-    "Neu: Schneller Modus zum Ausprobieren (Optionen) – Emulator läuft direkt auf dem Gerät, mit Rütteln",
-    "Normaler Modus bleibt Standard"
+    "Schneller Modus: Spielbild wird jetzt angezeigt",
+    "Verständliche Fehlermeldung, falls ein Spiel im schnellen Modus nicht startet"
   ]
 }
