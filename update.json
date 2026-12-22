@@ -1,11 +1,11 @@
 {
-  "versionCode": 23,
-  "versionName": "2.12",
-  "apk": "PS1-Spieler-2.12-23.apk",
-  "sha256": "141cb223bf1dede57d82e1d86bcfebf6a13f24ad69403e68ff47ed948aea1cfb",
+  "versionCode": 24,
+  "versionName": "2.13",
+  "apk": "PS1-Spieler-2.13-24.apk",
+  "sha256": "da10c9e207cea968cdaa3359277ad89c8b63a8d292ef122e2cf351308a4150de",
   "groesse": 5649513,
   "neu": [
-    "Schneller Modus ist jetzt Standard (startet ein Spiel so nicht, nimmt die App den normalen Modus)",
-    "Neu: Schärfere Grafik in den Optionen (doppelte Auflösung)"
+    "Neu: Zu zweit spielen mit zwei Controllern (Xbox und PlayStation gemischt)",
+    "Spieler tauschen im Spiel-Menü"
   ]
 }
