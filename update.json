@@ -1,11 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "2.13",
-  "apk": "PS1-Spieler-2.13-24.apk",
-  "sha256": "da10c9e207cea968cdaa3359277ad89c8b63a8d292ef122e2cf351308a4150de",
+  "versionCode": 25,
+  "versionName": "2.14",
+  "apk": "PS1-Spieler-2.14-25.apk",
+  "sha256": "2fcbc0641763f0e2c4f928f6f75fbcd446307fda43164a1954592f068c9be189",
   "groesse": 5649513,
   "neu": [
-    "Neu: Zu zweit spielen mit zwei Controllern (Xbox und PlayStation gemischt)",
-    "Spieler tauschen im Spiel-Menü"
+    "Memory Card wird im schnellen Modus erkannt (z. B. Frontschweine)"
   ]
 }
