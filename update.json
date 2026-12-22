@@ -1,11 +1,12 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apk": "PS1-Spieler-2.6-17.apk",
-  "sha256": "52b7f8e8703cda3d80c4b9a6fd67c105c3cd2d123f39b8b6358f0bf7b79faef6",
-  "groesse": 2699911,
+  "versionCode": 18,
+  "versionName": "2.7",
+  "apk": "PS1-Spieler-2.7-18.apk",
+  "sha256": "2b2dbc42111746d70083266aee32fc0d2fa59c05dc90b1aa71132ac6fe3509f7",
+  "groesse": 2724565,
   "neu": [
-    "Kopierschutz-Daten: .sbi-Dateien und CloneCD-Kopien (.ccd/.img/.sub) werden erkannt (z. B. für Frontschweine)",
-    "Spiel-Optionen zeigen „mit Kopierschutz-Daten“; neuer Hilfe-Eintrag"
+    "Fernseher: läuft auf Android TV, Google TV und Fire TV Stick (TV-Kachel, Fernbedienung)",
+    "Xbox-, PS4- und PS5-Controller auch am Fire TV",
+    "Neues Spiel-Menü (Zurück-Taste, SELECT+START): speichern, laden, CD wechseln, beenden"
   ]
 }
