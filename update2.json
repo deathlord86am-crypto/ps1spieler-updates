@@ -1,0 +1,11 @@
+{
+  "versionCode": 26,
+  "versionName": "2.15",
+  "apk": "PS1-Spieler-2.15-26.apk",
+  "sha256": "dfd9f1d2d3d1a5486aa166ce8ea2569434622ed6711f1c4a368e4c94fda798aa",
+  "groesse": 5649513,
+  "neu": [
+    "Neue, bei Google angemeldete App (de.ps1spieler.app)",
+    "Übernimmt beim ersten Start Spiele, Spielstände und Einstellungen aus der alten App"
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "2.14",
-  "apk": "PS1-Spieler-2.14-25.apk",
-  "sha256": "2fcbc0641763f0e2c4f928f6f75fbcd446307fda43164a1954592f068c9be189",
+  "versionCode": 26,
+  "versionName": "2.15",
+  "apk": "PS1-Spieler-alt-2.15-26.apk",
+  "sha256": "b6b42c5b1d88fa95fc201687eb23855cec62f13b5eb08062b04680c93ebc55e3",
   "groesse": 5649513,
   "neu": [
-    "Memory Card wird im schnellen Modus erkannt (z. B. Frontschweine)"
+    "Umzug in die neue PS1-Spieler-App (bei Google angemeldet)"
   ]
 }
