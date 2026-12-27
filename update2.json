@@ -1,11 +1,12 @@
 {
-  "versionCode": 26,
-  "versionName": "2.15",
-  "apk": "PS1-Spieler-2.15-26.apk",
-  "sha256": "dfd9f1d2d3d1a5486aa166ce8ea2569434622ed6711f1c4a368e4c94fda798aa",
-  "groesse": 5649513,
+  "versionCode": 27,
+  "versionName": "2.16",
+  "apk": "PS1-Spieler-2.16-27.apk",
+  "sha256": "3f3fbb87df575bff4bb5d3374f11003ebea036b2b5baf61057c9bb7952888efc",
+  "groesse": 5682558,
   "neu": [
-    "Neue, bei Google angemeldete App (de.ps1spieler.app)",
-    "Übernimmt beim ersten Start Spiele, Spielstände und Einstellungen aus der alten App"
+    "Bildfilter: Scharf, Weich, Röhren-Fernseher, LCD (Optionen)",
+    "Bildformat: Original 4:3 oder Bildschirm füllen",
+    "Bildfilter und Bildformat auch einzeln je Spiel (beim Spiel unter „⋯“)"
   ]
 }
