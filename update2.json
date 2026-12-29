@@ -1,12 +1,10 @@
 {
-  "versionCode": 27,
-  "versionName": "2.16",
-  "apk": "PS1-Spieler-2.16-27.apk",
-  "sha256": "3f3fbb87df575bff4bb5d3374f11003ebea036b2b5baf61057c9bb7952888efc",
+  "versionCode": 28,
+  "versionName": "2.17",
+  "apk": "PS1-Spieler-2.17-28.apk",
+  "sha256": "e0e3bad5be524f4d41b361272a0047a233ba97e2f62011b0b73a42daffcca5aa",
   "groesse": 5682558,
   "neu": [
-    "Bildfilter: Scharf, Weich, Röhren-Fernseher, LCD (Optionen)",
-    "Bildformat: Original 4:3 oder Bildschirm füllen",
-    "Bildfilter und Bildformat auch einzeln je Spiel (beim Spiel unter „⋯“)"
+    "Controller: kurze Tastendrücke gehen nicht mehr verloren"
   ]
 }
